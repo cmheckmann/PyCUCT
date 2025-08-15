@@ -1,0 +1,21 @@
+> organism
+# comment
+TTT 15.6(      )  UCU 15.6(      )  UAU 15.6(      )  UGU 15.6(      )
+TUC 15.6(      )  UCC 15.6(      )  UAC 15.6(      )  UGC 15.6(      )
+UUA 15.6(      )  UCA 15.6(      )  UAA 15.6(      )  UGA 15.6(      )
+UUG 15.7(      )  UCG 15.7(      )  UAG 15.7(      )  UGG 15.7(      )
+
+CUU 15.6(      )  CCU 15.6(      )  CAU 15.6(      )  CGU 15.6(      )
+CUC 15.6(      )  CCC 15.6(      )  CAC 15.6(      )  CGC 15.6(      )
+CUA 15.6(      )  CCA 15.6(      )  CAA 15.6(      )  CGA 15.6(      )
+CUG 15.7(      )  CCG 15.7(      )  CAG 15.7(      )  CGG 15.7(      )
+
+AUU 15.6(      )  ACT 15.6(      )  AAU 15.6(      )  AGU 15.6(      )
+AUC 15.6(      )  ACC 15.6(      )  AAC 15.6(      )  AGC 15.6(      )
+AUA 15.6(      )  ACA 15.6(      )  AAA 15.6(      )  AGA 15.6(      )
+AUG 15.7(      )  ACG 15.7(      )  AAG 15.7(      )  AGG 15.7(      )
+
+GTU 15.6(      )  GCU 15.6(      )  GAU 15.6(      )  GGT 15.6(      )
+GUC 15.6(      )  GCC 15.6(      )  GAC 15.6(      )  GGC 15.6(      )
+GUA 15.6(      )  GCA 15.6(      )  GAA 15.6(      )  GGA 15.6(      )
+GUG 15.7(      )  GCG 15.7(      )  GAG 15.7(      )  GGG 15.7(      )

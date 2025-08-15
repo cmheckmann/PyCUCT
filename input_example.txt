@@ -1,0 +1,48 @@
+# Lines containing a comment start with "#"
+# Lines containing a title start with ">"
+# Blank lines are ignored
+# Any other lines are treated as a codon usage table pertaining to the last > Title 
+# Titles are opional except when multiple organisms are provided. (Default title: "Unknown").
+# Duplicate organisms/codon will be overwritten in the program
+> Organism 1
+UUU  4.7(  6544)  UCU  1.8(  2554)  UAU  6.7(  9382)  UGU  1.1(  1474)
+UUC 29.6( 41537)  UCC 14.9( 20826)  UAC 18.1( 25313)  UGC  9.2( 12938)
+UUA  1.0(  1357)  UCA  1.4(  1929)  UAA  0.8(  1064)  UGA  2.0(  2774)
+UUG 12.9( 18078)  UCG 13.2( 18471)  UAG  0.4(   569)  UGG 14.6( 20517)
+
+CUU  3.0(  4217)  CCU  2.9(  4080)  CAU  7.7( 10814)  CGU  4.2(  5828)
+CUC  8.7( 12213)  CCC 12.5( 17523)  CAC 14.1( 19813)  CGC 43.3( 60675)
+CUA  1.5(  2158)  CCA  2.4(  3386)  CAA  8.5( 11874)  CGA  2.2(  3062)
+CUG 87.7(123050)  CCG 31.6( 44352)  CAG 35.3( 49456)  CGG 14.2( 19885)
+
+AUU  4.9(  6907)  ACU  2.2(  3143)  AAU  7.9( 11009)  AGU  1.8(  2462)
+AUC 35.6( 49977)  ACC 27.3( 38256)  AAC 20.7( 29079)  AGC 23.3( 32682)
+AUA  3.5(  4853)  ACA  1.5(  2125)  AAA  7.7( 10767)  AGA  1.3(  1777)
+AUG 23.9( 33544)  ACG 11.3( 15870)  AAG 28.1( 39430)  AGG  3.5(  4846)
+
+GUU  3.6(  5010)  GCU  6.1(  8598)  GAU 13.0( 18207)  GGU  4.5(  6257)
+GUC 20.9( 29318)  GCC 64.9( 90982)  GAC 41.3( 57860)  GGC 67.8( 95095)
+GUA  2.7(  3847)  GCA  4.9(  6846)  GAA 21.9( 30708)  GGA  4.7(  6604)
+GUG 40.3( 56450)  GCG 48.6( 68149)  GAG 31.7( 44484)  GGG  6.8(  9493)
+
+> Organism 2
+# https://www.kazusa.or.jp/codon/cgi-bin/showcodon.cgi?species=550
+UUU 18.3(  1632)  UCU  8.7(   780)  UAU 14.2(  1265)  UGU  3.6(   321)
+UUC 17.1(  1523)  UCC 10.6(   942)  UAC 14.1(  1261)  UGC  6.5(   581)
+UUA  9.5(   849)  UCA  7.8(   692)  UAA  1.9(   166)  UGA  0.8(    74)
+UUG 10.9(   970)  UCG 11.1(   989)  UAG  0.5(    45)  UGG 16.6(  1485)
+
+CUU 12.2(  1093)  CCU  8.7(   776)  CAU 11.7(  1041)  CGU 15.8(  1411)
+CUC 13.6(  1210)  CCC  9.1(   813)  CAC 11.2(   996)  CGC 22.2(  1978)
+CUA  5.1(   455)  CCA  7.9(   701)  CAA 10.6(   947)  CGA  4.7(   420)
+CUG 50.5(  4512)  CCG 24.0(  2141)  CAG 31.4(  2803)  CGG  9.0(   805)
+
+AUU 22.2(  1980)  ACU  6.7(   596)  AAU 13.3(  1185)  AGU  7.3(   655)
+AUC 24.4(  2179)  ACC 24.6(  2198)  AAC 21.7(  1940)  AGC 16.7(  1493)
+AUA  5.0(   448)  ACA  7.6(   674)  AAA 26.2(  2343)  AGA  3.7(   333)
+AUG 26.3(  2349)  ACG 17.6(  1570)  AAG 16.8(  1499)  AGG  2.3(   201)
+
+GUU 17.3(  1542)  GCU 16.5(  1473)  GAU 30.3(  2706)  GGU 20.6(  1839)
+GUC 18.0(  1603)  GCC 33.4(  2978)  GAC 20.8(  1855)  GGC 32.6(  2912)
+GUA  9.4(   837)  GCA 18.3(  1633)  GAA 29.4(  2627)  GGA  9.0(   807)
+GUG 27.3(  2438)  GCG 36.4(  3248)  GAG 26.3(  2345)  GGG 12.3(  1100)
